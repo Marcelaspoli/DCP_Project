@@ -56,12 +56,11 @@ I built my own dataset by recording my evening routine (dinner, caffeine, bedtim
 Each morning I add a new row to the Excel sheet. Dropdowns keep the categories consistent, and formulas calculate `weekday`, `sleep_hrs` and `hrs_dinner_to_bed`. I then export the sheet to CSV and commit both files to GitHub, so the repository has a dated record of my data collection.
 
 # Findings
+Throughout this project, I explored how my eating habits, caffeine consumption and daily routine relate to my sleep and morning behaviour. I found that consuming caffeine at night was associated with falling asleep approximately 69 minutes later and experiencing slightly worse sleep quality. Home-cooked meals were also associated with better sleep quality compared to fast food.
 
-Q1 : The analysis shows that nighttime caffeine consumption is associated with later bedtimes and lower sleep quality. On nights without       caffeine, my average bedtime was approximately 01:14, compared to 02:23 on nights when I consumed caffeine after 18:00. This represents an average delay of 68.8 minutes. My average sleep quality also decreased from 3.55 to 3.17 out of 5, representing a reduction of 0.38 points.
-These findings suggest that nighttime caffeine consumption may negatively affect both my bedtime and sleep quality.
+The correlation analysis showed that my daily routine was one of the most relevant factors linked to snoozing and being late. University days had the strongest positive correlation with snoozing, while snoozing itself was the factor most closely linked to lateness. Surprisingly, sleep duration and sleep quality had very little correlation with being late.
 
-Q2 : The analysis shows that healthy meals are associated with better sleep quality compared to fast food. My average sleep quality after eating a healthy, home-cooked meal was 3.50 out of 5, compared to 3.11 after eating fast food, representing a difference of 0.39 points.
-Although the difference is relatively small, the results suggest that eating home-cooked meals may contribute to better sleep quality. However, other factors, such as dinner time, caffeine consumption and daily routines, may also influence these results. Therefore, the findings indicate a positive association between healthy meals and sleep quality rather than a direct causal relationship.
+Overall, the project helped me identify patterns in my lifestyle and understand that my sleeping habits and morning behaviour are associated with a combination of factors rather than a single one.
 
 # List of files in the project
 
@@ -77,15 +76,15 @@ Although the difference is relatively small, the results suggest that eating hom
 My own daily routine.
 
 # What I am most proud of in the assignment
+I am most proud of having developed a complete data analysis project using data that I collected myself. I was able to turn everyday observations into a structured dataset, formulate meaningful questions and use programming and statistical methods to investigate them.
 
+I am also proud of how much more comfortable and independent I became with Python throughout the assignment. Instead of simply working with an existing dataset, I went through the entire process, from data collection and preparation to analysis, visualisation and interpretation. The project allowed me to apply what I learned in class and with my own independent studies to something personally relevant and gain insights that could help me improve my daily habits.
 
 
 # What I learned
+During this assignment, I developed my skills in Python, Pandas and Matplotlib. I learned how to collect, clean, transform and analyse real-world data, handle time values across midnight, group categorical data and create graphs to communicate my findings.
 
-Through this analysis, I learned how to transform time-based data into numerical values while correctly handling times after midnight. I also developed my understanding of data grouping, aggregation and comparative analysis using Pandas, as well as data visualisation using Matplotlib.
+I also learned how to use correlation analysis to identify relationships between variables and how important data cleaning is to obtaining accurate results. Most importantly, I learned that data can challenge my initial assumptions and that identifying a correlation does not necessarily mean that one variable causes another.
 
-From a personal perspective, I learned that consuming caffeine in the evening is associated with noticeably later bedtimes and slightly poorer sleep quality. This insight could help me make more informed decisions about my caffeine consumption and improve my sleeping habits.
-
-Additionally, I learned the importance of distinguishing correlation from causation and considering other variables before drawing definitive conclusions from data, the importance of cleaning categorical data before performing aggregation and statistical analysis.
 
 <img width="4978" height="3508" alt="IMG_1581" src="https://github.com/user-attachments/assets/26129de1-fa21-4efb-a446-674d916e9db0" />
