@@ -4,7 +4,11 @@ https://github.com/skooter500/dcp26-assignment/blob/main/dataset_assignment.md
 
 A personal dataset tracking my night-time routine, built to find out whether anything I do in the evening affects how I wake up the next day.
 
-# Questions 
+# Description of the project
+
+I built my own dataset by recording my evening routine (dinner, caffeine, bedtime) and how I woke up the next day. I then analyse it to see which parts of my routine are linked to my sleep and my mornings.
+
+# Questions to be answered
 
 - Does **caffeine at night** change how late I fall asleep or how good my sleep was?
 - Do **healthy meals** vs **fast food** lead to different sleep quality?
@@ -40,10 +44,6 @@ The data is recorded in `data/sleep_habits.csv` (the same data also lives in `DC
 - I log every morning at the same time, so I don't reconstruct from memory.
 - All times use the 24-hour format.
 - Data collection started on 19 October 2026.
-  
-# Description of the project
-
-I built my own dataset by recording my evening routine (dinner, caffeine, bedtime) and how I woke up the next day. I then analyse it to see which parts of my routine are linked to my sleep and my mornings.
 
 # Instructions for use
 
