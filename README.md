@@ -71,6 +71,10 @@ Overall, the project helped me identify patterns in my lifestyle and understand 
 | data/sleep_habits.csv | Self written (CSV export of the spreadsheet) |
 | images/ | Graphs based on data created by mathplotlib |
 | Q1.py | Self written |
+| Q2.py | Self written |
+| Q3.py | Self written |
+| Q4.py | Self written |
+| Q5.py | Self written |
 
 # References
 My own daily routine.
