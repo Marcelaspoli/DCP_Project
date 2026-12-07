@@ -1,14 +1,15 @@
-# Data Centric Programming Assignment 2026
+# Sleep & Behavioural Analytics
+### Data Centric Programming Assignment 2026
 
 https://github.com/skooter500/dcp26-assignment/blob/main/dataset_assignment.md
 
 A personal dataset tracking my night-time routine, built to find out whether anything I do in the evening affects how I wake up the next day.
 
-# Description of the project
+## Description of the project
 
 I built my own dataset by recording my evening routine (dinner, caffeine, bedtime) and how I woke up the next day. I then analyse it to see which parts of my routine are linked to my sleep and my mornings.
 
-# Questions to be answered
+## Questions to be answered
 
 - Does **caffeine at night** change how late I fall asleep or how good my sleep was?
 - Do **healthy meals** vs **fast food** lead to different sleep quality?
@@ -16,7 +17,7 @@ I built my own dataset by recording my evening routine (dinner, caffeine, bedtim
 - Does the type of day (**University**, **Free** or **Work**) change my sleep and wake-up patterns?
 - Which factors are most linked to **snoozing** or being **late**?
 
-# Data Dictionary
+## Data Dictionary
 
 The data is recorded in `data/sleep_habits.csv` (the same data also lives in `DCP_dataset.xlsx`). One row per night, logged every morning.
 
@@ -45,15 +46,17 @@ The data is recorded in `data/sleep_habits.csv` (the same data also lives in `DC
 - All times use the 24-hour format.
 - Data collection started on 19 October 2026.
 
-# Instructions for use
+## How it works:
+
+Each morning I add a new row to the Excel sheet. Dropdowns keep the categories consistent, and formulas calculate `weekday`, `sleep_hrs` and `hrs_dinner_to_bed`. I then export the sheet to CSV and commit both files to GitHub, so the repository has a dated record of my data collection.
+
+
+## Instructions for use
 
 1. Clone the repository: `git clone https://github.com/Marcelaspoli/DCP_Project.git`
 2. Open `data/sleep_habits.csv` for the raw data, or `DCP_dataset.xlsx` for the spreadsheet version with dropdowns and formulas.
 3. Run the analysis: `python main.py`
 
-## How it works:
-
-Each morning I add a new row to the Excel sheet. Dropdowns keep the categories consistent, and formulas calculate `weekday`, `sleep_hrs` and `hrs_dinner_to_bed`. I then export the sheet to CSV and commit both files to GitHub, so the repository has a dated record of my data collection.
 
 ## Interactive Interface
 
